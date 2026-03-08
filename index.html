@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Amigo secreto</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<link rel="stylesheet" href="css/estilos.css">
+
+</head>
+
+<body>
+
+<class="container mt-5">
+
+<h1 class="text-center">Amigo secreto</h1>
+<p class="text-center">Organiza tu intercambio fácilmente</p>
+<img style="display: block; margin: 0 auto;" src="regalo.jpg" alt="Amigo secreto">
+
+<hr>
+
+<div class="row g-4">
+
+
+
+<div class="col-12 col-md-6">
+
+<div class="card-custom">
+
+<h4>Datos del Evento</h4>
+
+<label>Organizador</label>
+<input id="organizador" class="form-control">
+
+<label class="mt-2">¿Participa?</label>
+<select id="participaOrganizador" class="form-control">
+<option value="si">Sí</option>
+<option value="no">No</option>
+</select>
+
+<label class="mt-2">Tipo de evento</label>
+<select id="tipoEvento" class="form-control" onchange="mostrarOtroEvento()">
+
+<option value="Navidad">Navidad</option>
+<option value="Cumpleaños">Cumpleaños</option>
+<option value="Posada">Posada</option>
+<option value="otro">Otro</option>
+
+</select>
+
+<input id="otroEvento"
+class="form-control mt-2"
+placeholder="Nombre del evento"
+style="display:none">
+
+<label class="mt-2">Fecha</label>
+<input type="date" id="fecha" class="form-control">
+
+<label class="mt-2">Presupuesto</label>
+<select id="presupuesto" class="form-control">
+
+<option value="200">$200</option>
+<option value="300">$300</option>
+<option value="500">$500</option>
+</select>
+
+</div>
+
+</div>
+<div class="col-12 col-md-6">
+
+<div class="card-custom">
+
+<h4>Participantes</h4>
+
+<input id="nombreParticipante" class="form-control">
+
+<button onclick="agregarParticipante()" class="btn btn-danger mt-2">
+Agregar
+</button>
+
+<h5 class="mt-3">Lista</h5>
+
+<div id="listaParticipantes"></div>
+
+<h5 class="mt-3">Arrastra al intercambio</h5>
+
+<div id="dropzone"
+class="dropzone"
+ondragover="allowDrop(event)"
+ondrop="drop(event)">
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="card-custom mt-4">
+
+<h4>Exclusiones</h4>
+
+<select id="persona1" class="form-control"></select>
+
+<select id="persona2" class="form-control mt-2"></select>
+
+<button onclick="agregarExclusion()" class="btn btn-warning mt-2">
+Agregar exclusión
+</button>
+
+<ul id="listaExclusiones" class="mt-3"></ul>
+
+</div>
+
+
+<div class="text-center mt-4">
+
+<button onclick="guardarEvento()" class="btn btn-success">
+Guardar evento
+</button>
+
+<a href="sorteo.html" class="btn btn-primary">
+Ir al sorteo
+</a>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

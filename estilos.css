@@ -1,0 +1,537 @@
+/* ==============================
+ESTILO GENERAL
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ff8e88 50%, #ffd93d 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+/* ==============================
+TITULO
+============================== */
+
+h1 {
+    color: white;
+    font-weight: 800;
+    font-size: 3rem;
+    text-shadow: 3px 3px 0 rgba(255,107,107,0.3);
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.text-center p {
+    color: rgba(255,255,255,0.95);
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* ==============================
+CARDS
+============================== */
+
+.card-custom {
+    background: white;
+    border-radius: 30px;
+    padding: 30px;
+    box-shadow: 0 30px 60px rgba(255,107,107,0.3);
+    transition: all 0.3s ease;
+    border: 3px solid white;
+    text-align: center;
+}
+
+.card-custom:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 40px 70px rgba(255,107,107,0.4);
+}
+
+.card-custom h4 {
+    color: #ff6b6b;
+    font-weight: 700;
+    margin-bottom: 25px;
+    font-size: 1.5rem;
+    text-align: center;
+    background: rgba(255,107,107,0.1);
+    padding: 10px 20px;
+    border-radius: 50px;
+    display: inline-block;
+    width: auto;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ==============================
+FORMULARIOS
+============================== */
+
+.form-control {
+    border: 3px solid #fff0f0;
+    border-radius: 50px;
+    padding: 12px 20px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: #fff9f9;
+    width: 100%;
+    text-align: center;
+}
+
+.form-control:focus {
+    border-color: #ff6b6b;
+    box-shadow: 0 0 0 0.3rem rgba(255,107,107,0.2);
+    outline: none;
+    background: white;
+}
+
+label {
+    font-weight: 600;
+    color: #ff6b6b;
+    margin-bottom: 8px;
+    display: block;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+/* ==============================
+BOTONES
+============================== */
+
+.btn {
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: auto;
+    min-width: 150px;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ff8e88 100%);
+    color: white;
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #ffd93d 0%, #ffb347 100%);
+    color: #ff6b6b;
+}
+
+.btn-warning {
+    background: linear-gradient(135deg, #ff8e88 0%, #ff6b6b 100%);
+    color: white;
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #ff4757 0%, #ff6b6b 100%);
+    color: white;
+}
+
+/* ==============================
+DROPZONE
+============================== */
+
+.dropzone {
+    border: 4px dashed #ffd93d;
+    border-radius: 30px;
+    padding: 25px;
+    min-height: 150px;
+    background: linear-gradient(45deg, #fff9f9 0%, #ffffff 100%);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.dropzone:hover {
+    border-color: #ff6b6b;
+    background: linear-gradient(45deg, #ffffff 0%, #fff9f9 100%);
+}
+
+/* ==============================
+PARTICIPANTES
+============================== */
+
+.participante {
+    background: linear-gradient(135deg, #ffd93d 0%, #ffb347 100%);
+    color: #ff6b6b;
+    padding: 12px 25px;
+    margin: 5px;
+    border-radius: 50px;
+    cursor: grab;
+    display: inline-block;
+    font-weight: 700;
+    box-shadow: 0 6px 12px rgba(255,107,107,0.2);
+    transition: all 0.3s ease;
+    border: 3px solid white;
+    font-size: 1rem;
+}
+
+.participante:hover {
+    transform: scale(1.05) rotate(2deg);
+    box-shadow: 0 12px 20px rgba(255,107,107,0.3);
+    background: linear-gradient(135deg, #ffb347 0%, #ffd93d 100%);
+}
+
+.participante:active {
+    cursor: grabbing;
+    transform: scale(0.95);
+}
+
+/* ==============================
+LISTAS
+============================== */
+
+#listaParticipantes {
+    min-height: 100px;
+    padding: 20px;
+    background: #fff9f9;
+    border-radius: 30px;
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+ul {
+    background: white;
+    padding: 25px;
+    border-radius: 30px;
+    box-shadow: 0 15px 40px rgba(255,107,107,0.15);
+    list-style: none;
+    text-align: center;
+}
+
+ul li {
+    padding: 12px 20px;
+    margin: 10px 0;
+    background: linear-gradient(135deg, #fff9f9 0%, #ffffff 100%);
+    border-radius: 50px;
+    border: 2px solid #ffd93d;
+    font-weight: 600;
+    color: #ff6b6b;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+ul li:hover {
+    transform: translateX(5px);
+    border-color: #ff6b6b;
+    background: #fff0f0;
+}
+
+/* ==============================
+SELECTS DE EXCLUSIONES
+============================== */
+
+#persona1, #persona2 {
+    margin-bottom: 15px;
+    text-align: center;
+    text-align-last: center;
+}
+
+/* ==============================
+RESULTADOS DEL SORTEO
+============================== */
+
+#resultados {
+    margin-top: 30px;
+}
+
+#resultados li {
+    background: linear-gradient(135deg, #ffd93d 0%, #ffb347 100%);
+    color: #ff6b6b;
+    border: 3px solid white;
+    font-size: 1.2rem;
+    text-align: center;
+    font-weight: 700;
+    padding: 15px;
+}
+
+/* ==============================
+DATOS DEL EVENTO EN SORTEO.HTML
+============================== */
+
+#datos {
+    background: #fff9f9;
+    padding: 25px;
+    border-radius: 30px;
+    line-height: 2;
+    color: #ff6b6b;
+    font-size: 1.1rem;
+    text-align: center;
+    border: 3px solid #ffd93d;
+}
+
+#datos b {
+    color: #ff6b6b;
+    font-size: 1.3rem;
+    background: rgba(255,217,61,0.2);
+    padding: 3px 10px;
+    border-radius: 50px;
+    display: inline-block;
+}
+
+/* ==============================
+ESPACIADO Y MÁRGENES
+============================== */
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.col-12 {
+    width: 100%;
+    padding: 15px;
+}
+
+.mt-4 {
+    margin-top: 2rem;
+}
+
+.mt-5 {
+    margin-top: 3rem;
+}
+
+.g-4 {
+    gap: 1.5rem;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* ==============================
+ANIMACIONES
+============================== */
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card-custom {
+    animation: slideIn 0.6s ease-out;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+.participante {
+    animation: bounce 2s infinite;
+}
+
+/* ==============================
+RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.2rem;
+    }
+    
+    .card-custom {
+        padding: 20px;
+    }
+    
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.85rem;
+        min-width: 120px;
+    }
+    
+    .participante {
+        padding: 10px 18px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+    
+    .container {
+        padding: 0 10px;
+    }
+    
+    .card-custom h4 {
+        font-size: 1.2rem;
+        padding: 8px 16px;
+    }
+    
+    .btn {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
+
+/* ==============================
+CENTRADO EXTRA
+============================== */
+
+.d-flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.text-center * {
+    text-align: center;
+}
+
+input, select {
+    text-align: center;
+    text-align-last: center;
+}
+
+/* Para centrar los botones en el contenedor */
+.text-center.mt-4 {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+/* ==============================
+NUEVAS CLASES PARA SORTEO.JS
+============================== */
+
+.titulo-seccion {
+    color: #ff6b6b;
+    font-weight: 700;
+    margin: 20px 0 15px;
+    font-size: 1.3rem;
+    background: rgba(255,107,107,0.1);
+    padding: 8px 20px;
+    border-radius: 50px;
+    display: inline-block;
+}
+
+#datos p {
+    margin: 10px 0;
+    color: #ff6b6b;
+}
+
+#datos .participante {
+    margin: 5px;
+    display: inline-block;
+}
+
+/* Resultados del sorteo */
+#resultados {
+    margin-top: 30px;
+    list-style: none;
+    padding: 0;
+}
+
+#resultados li {
+    background: linear-gradient(135deg, #ffd93d 0%, #ffb347 100%);
+    color: #ff6b6b;
+    border: 3px solid white;
+    font-size: 1.2rem;
+    text-align: center;
+    font-weight: 700;
+    padding: 15px;
+    border-radius: 50px;
+    margin: 10px 0;
+    box-shadow: 0 6px 12px rgba(255,107,107,0.2);
+}
+
+/* ==============================
+MEJORAS PARA EL DROPZONE
+============================== */
+
+#dropzone {
+    min-height: 150px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* ==============================
+SELECTS MEJORADOS
+============================== */
+
+#persona1, #persona2 {
+    margin-bottom: 15px;
+    text-align: center;
+    text-align-last: center;
+    cursor: pointer;
+}
+
+/* ==============================
+LISTA DE EXCLUSIONES MEJORADA
+============================== */
+
+#listaExclusiones {
+    list-style: none;
+    padding: 0;
+}
+
+#listaExclusiones li {
+    margin: 10px 0;
+}
+
+/* ==============================
+ESPACIADO PARA LOS BOTONES
+============================== */
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
